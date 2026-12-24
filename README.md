@@ -56,7 +56,7 @@ My programming exercises and early experiments are organized in a single directo
 <a href="https://github.com/zvieirafm?tab=repositories"><img width="49%" alt="GitHub repository statistics" src="https://github-readme-stats.vercel.app/api?username=zvieirafm&show_icons=true&hide_border=true&bg_color=141414&title_color=EAC49A&text_color=F5F3EF&icon_color=EAC49A"/></a>
 <a href="https://github.com/zvieirafm?tab=repositories"><img width="49%" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zvieirafm&layout=compact&hide_border=true&bg_color=141414&title_color=EAC49A&text_color=F5F3EF"/></a>
 
-<img width="98%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=zvieirafm&bg_color=141414&color=EAC49A&line=EAC49A&point=F5F3EF&hide_border=true&area=true"/>
+<p><a href="https://github.com/zvieirafm#js-contribution-activity-description">View GitHub contribution activity</a></p>
 
 </div>
 
