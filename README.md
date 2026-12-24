@@ -14,9 +14,13 @@ I develop academic and personal projects while strengthening my programming skil
 
 ## Tech Stack
 
+Languages and tools I've worked with.
+
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-141414?style=for-the-badge&logo=python&logoColor=EAC49A)
+![Java](https://img.shields.io/badge/Java-141414?style=for-the-badge&logo=openjdk&logoColor=EAC49A)
+![Dart](https://img.shields.io/badge/Dart-141414?style=for-the-badge&logo=dart&logoColor=EAC49A)
 ![JavaScript](https://img.shields.io/badge/JavaScript-141414?style=for-the-badge&logo=javascript&logoColor=EAC49A)
 ![HTML5](https://img.shields.io/badge/HTML5-141414?style=for-the-badge&logo=html5&logoColor=EAC49A)
 ![CSS3](https://img.shields.io/badge/CSS3-141414?style=for-the-badge&logo=css&logoColor=EAC49A)
