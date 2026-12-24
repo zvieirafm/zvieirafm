@@ -1,12 +1,6 @@
 <div align="center">
 
-# M V.
-
-### MAURÍCIO VIEIRA
-
-`Software Development · Technology · Creative Thinking`
-
-[![GitHub](https://img.shields.io/badge/GitHub-zvieirafm-141414?style=flat-square&logo=github&logoColor=EAC49A)](https://github.com/zvieirafm)
+<img src="assets/mv-carbon.gif" width="100%" alt="Maurício Vieira — MV monogram, software development, @zvieirafm"/>
 
 </div>
 
