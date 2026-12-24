@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/mv-carbon.gif" width="100%" alt="Maurício Vieira — MV monogram, software development, @zvieirafm"/>
+<!-- Previous 2D banner: assets/mv-carbon.gif -->
+<img src="assets/mv-carbon-3d.gif" width="100%" alt="Maurício Vieira — MV monogram, software development, @zvieirafm"/>
 
 </div>
 
