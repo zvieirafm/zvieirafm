@@ -42,11 +42,16 @@ Collaborative library management prototype.
 
 <h2><img src="assets/carbon-learning.svg" width="100%" alt="Learning &amp; repositories"/></h2>
 
-My programming exercises and early experiments are organized in a single directory, preserving their original source and history.
+I learn through hands-on projects and programming exercises, with original work preserved in each repository.
 
-[Browse the repository directory →](REPOSITORIES.md)
+- **Programming practice:** 59 numbered exercises documenting my learning journey.
+- **Applied development:** web prototypes, Python applications and collaborative software projects.
+
+[Explore the organized repository directory →](REPOSITORIES.md)
 
 <h2><img src="assets/carbon-activity.svg" width="100%" alt="GitHub activity"/></h2>
+
+<a href="https://github.com/zvieirafm#js-contribution-activity-description"><img src="assets/carbon-contributions.svg" width="100%" alt="3D contribution landscape: a dated snapshot of the GitHub contribution calendar"/></a>
 
 <div align="center">
 
@@ -54,6 +59,15 @@ My programming exercises and early experiments are organized in a single directo
 <a href="https://github.com/zvieirafm?tab=repositories"><img width="49%" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zvieirafm&layout=compact&hide_border=false&border_color=604C39&border_radius=10&bg_color=151517&title_color=EAC49A&text_color=F4EEE6"/></a>
 
 <p><a href="https://github.com/zvieirafm#js-contribution-activity-description">View GitHub contribution activity</a></p>
+
+</div>
+
+<h2><img src="assets/carbon-contact.svg" width="100%" alt="Contact"/></h2>
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-1B1B1D?style=for-the-badge&logo=maildotru&logoColor=EAC49A)](mailto:mauriciovieira5878@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-1B1B1D?style=for-the-badge&logo=instagram&logoColor=EAC49A)](https://www.instagram.com/zvieirafm/)
 
 </div>
 
